@@ -29,6 +29,7 @@
 | [0130-surrounded-regions](https://github.com/kushagra1007/Leetcode-break/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/kushagra1007/Leetcode-break/tree/master/0134-gas-station) |
 | [0139-word-break](https://github.com/kushagra1007/Leetcode-break/tree/master/0139-word-break) |
+| [0169-majority-element](https://github.com/kushagra1007/Leetcode-break/tree/master/0169-majority-element) |
 | [0174-dungeon-game](https://github.com/kushagra1007/Leetcode-break/tree/master/0174-dungeon-game) |
 | [0189-rotate-array](https://github.com/kushagra1007/Leetcode-break/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/kushagra1007/Leetcode-break/tree/master/0198-house-robber) |
@@ -244,6 +245,7 @@
 | [0053-maximum-subarray](https://github.com/kushagra1007/Leetcode-break/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kushagra1007/Leetcode-break/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/kushagra1007/Leetcode-break/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0169-majority-element](https://github.com/kushagra1007/Leetcode-break/tree/master/0169-majority-element) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/kushagra1007/Leetcode-break/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0347-top-k-frequent-elements](https://github.com/kushagra1007/Leetcode-break/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/kushagra1007/Leetcode-break/tree/master/0912-sort-an-array) |
@@ -295,6 +297,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/kushagra1007/Leetcode-break/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/kushagra1007/Leetcode-break/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/kushagra1007/Leetcode-break/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/kushagra1007/Leetcode-break/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/kushagra1007/Leetcode-break/tree/master/0295-find-median-from-data-stream) |
@@ -511,6 +514,7 @@
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/kushagra1007/Leetcode-break/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/kushagra1007/Leetcode-break/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/kushagra1007/Leetcode-break/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/kushagra1007/Leetcode-break/tree/master/0912-sort-an-array) |
@@ -533,6 +537,7 @@
 | [0141-linked-list-cycle](https://github.com/kushagra1007/Leetcode-break/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/kushagra1007/Leetcode-break/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kushagra1007/Leetcode-break/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/kushagra1007/Leetcode-break/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/kushagra1007/Leetcode-break/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/kushagra1007/Leetcode-break/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/kushagra1007/Leetcode-break/tree/master/0217-contains-duplicate) |
@@ -950,4 +955,8 @@
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/kushagra1007/Leetcode-break/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/kushagra1007/Leetcode-break/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
