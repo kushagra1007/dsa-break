@@ -16,6 +16,7 @@
 | [0051-n-queens](https://github.com/kushagra1007/Leetcode-break/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/kushagra1007/Leetcode-break/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/kushagra1007/Leetcode-break/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/kushagra1007/Leetcode-break/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/kushagra1007/Leetcode-break/tree/master/0078-subsets) |
@@ -97,6 +98,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/kushagra1007/Leetcode-break/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0059-spiral-matrix-ii) |
 | [2073-time-needed-to-buy-tickets](https://github.com/kushagra1007/Leetcode-break/tree/master/2073-time-needed-to-buy-tickets) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kushagra1007/Leetcode-break/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2596-check-knight-tour-configuration](https://github.com/kushagra1007/Leetcode-break/tree/master/2596-check-knight-tour-configuration) |
@@ -213,6 +215,7 @@
 | ------- |
 | [0037-sudoku-solver](https://github.com/kushagra1007/Leetcode-break/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/kushagra1007/Leetcode-break/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/kushagra1007/Leetcode-break/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/kushagra1007/Leetcode-break/tree/master/0130-surrounded-regions) |
