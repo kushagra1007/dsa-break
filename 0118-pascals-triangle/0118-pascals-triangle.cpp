@@ -1,16 +1,32 @@
 class Solution {
 public:
+
+    int getValue(int i, int j, vector<vector<int>>& dp) {
+        if (j == 0 || j == i)
+            return 1;
+
+        if (dp[i][j] != -1)
+            return dp[i][j];
+
+        return dp[i][j] = getValue(i - 1, j - 1, dp) + getValue(i - 1, j, dp);
+    }
+
     vector<vector<int>> generate(int numRows) {
-        vector<vector<int>> dp(numRows);
+        vector<vector<int>> ans;
+
+        vector<vector<int>> dp(numRows, vector<int>(numRows, -1));
 
         for (int i = 0; i < numRows; i++) {
-            dp[i].resize(i + 1, 1);
+            vector<int> row;
 
-            for (int j = 1; j < i; j++) {
-                dp[i][j] = dp[i - 1][j - 1] + dp[i - 1][j];
+            for (int j = 0; j <= i; j++) {
+                row.push_back(getValue(i, j, dp));
             }
+
+            ans.push_back(row);
         }
 
-        return dp;
+        return ans;
     }
+    
 };
