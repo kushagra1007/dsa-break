@@ -21,6 +21,7 @@
 | [0063-unique-paths-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/kushagra1007/Leetcode-break/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/kushagra1007/Leetcode-break/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/kushagra1007/Leetcode-break/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/kushagra1007/Leetcode-break/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kushagra1007/Leetcode-break/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -221,6 +222,7 @@
 | [0059-spiral-matrix-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/kushagra1007/Leetcode-break/tree/master/0064-minimum-path-sum) |
+| [0079-word-search](https://github.com/kushagra1007/Leetcode-break/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/kushagra1007/Leetcode-break/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/kushagra1007/Leetcode-break/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/kushagra1007/Leetcode-break/tree/master/0200-number-of-islands) |
@@ -420,6 +422,7 @@
 | [0051-n-queens](https://github.com/kushagra1007/Leetcode-break/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/kushagra1007/Leetcode-break/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/kushagra1007/Leetcode-break/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0090-subsets-ii) |
 | [0095-unique-binary-search-trees-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0095-unique-binary-search-trees-ii) |
 | [0131-palindrome-partitioning](https://github.com/kushagra1007/Leetcode-break/tree/master/0131-palindrome-partitioning) |
@@ -439,6 +442,7 @@
 | [0022-generate-parentheses](https://github.com/kushagra1007/Leetcode-break/tree/master/0022-generate-parentheses) |
 | [0044-wildcard-matching](https://github.com/kushagra1007/Leetcode-break/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/kushagra1007/Leetcode-break/tree/master/0072-edit-distance) |
+| [0079-word-search](https://github.com/kushagra1007/Leetcode-break/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/kushagra1007/Leetcode-break/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/kushagra1007/Leetcode-break/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/kushagra1007/Leetcode-break/tree/master/0139-word-break) |
@@ -455,6 +459,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/kushagra1007/Leetcode-break/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/kushagra1007/Leetcode-break/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/kushagra1007/Leetcode-break/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/kushagra1007/Leetcode-break/tree/master/0099-recover-binary-search-tree) |
