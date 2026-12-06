@@ -20,6 +20,7 @@
 | [0059-spiral-matrix-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/kushagra1007/Leetcode-break/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/kushagra1007/Leetcode-break/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/kushagra1007/Leetcode-break/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/kushagra1007/Leetcode-break/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/kushagra1007/Leetcode-break/tree/master/0088-merge-sorted-array) |
@@ -222,6 +223,7 @@
 | [0059-spiral-matrix-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/kushagra1007/Leetcode-break/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/kushagra1007/Leetcode-break/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/kushagra1007/Leetcode-break/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/kushagra1007/Leetcode-break/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/kushagra1007/Leetcode-break/tree/master/0174-dungeon-game) |
@@ -547,6 +549,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/kushagra1007/Leetcode-break/tree/master/0001-two-sum) |
 | [0037-sudoku-solver](https://github.com/kushagra1007/Leetcode-break/tree/master/0037-sudoku-solver) |
+| [0073-set-matrix-zeroes](https://github.com/kushagra1007/Leetcode-break/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kushagra1007/Leetcode-break/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/kushagra1007/Leetcode-break/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0133-clone-graph](https://github.com/kushagra1007/Leetcode-break/tree/master/0133-clone-graph) |
