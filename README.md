@@ -23,6 +23,7 @@
 | [0063-unique-paths-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/kushagra1007/Leetcode-break/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/kushagra1007/Leetcode-break/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/kushagra1007/Leetcode-break/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/kushagra1007/Leetcode-break/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/kushagra1007/Leetcode-break/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/kushagra1007/Leetcode-break/tree/master/0088-merge-sorted-array) |
@@ -318,6 +319,7 @@
 | ------- |
 | [0015-3sum](https://github.com/kushagra1007/Leetcode-break/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/kushagra1007/Leetcode-break/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/kushagra1007/Leetcode-break/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/kushagra1007/Leetcode-break/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/kushagra1007/Leetcode-break/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/kushagra1007/Leetcode-break/tree/master/0217-contains-duplicate) |
@@ -612,6 +614,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kushagra1007/Leetcode-break/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/kushagra1007/Leetcode-break/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/kushagra1007/Leetcode-break/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/kushagra1007/Leetcode-break/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/kushagra1007/Leetcode-break/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/kushagra1007/Leetcode-break/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/kushagra1007/Leetcode-break/tree/master/0141-linked-list-cycle) |
@@ -955,6 +958,7 @@
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/kushagra1007/Leetcode-break/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/kushagra1007/Leetcode-break/tree/master/0455-assign-cookies) |
 ## Enumeration
 |  |
@@ -990,4 +994,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/kushagra1007/Leetcode-break/tree/master/0169-majority-element) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/kushagra1007/Leetcode-break/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
