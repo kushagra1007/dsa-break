@@ -39,6 +39,7 @@
 | [0130-surrounded-regions](https://github.com/kushagra1007/Leetcode-break/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/kushagra1007/Leetcode-break/tree/master/0134-gas-station) |
 | [0139-word-break](https://github.com/kushagra1007/Leetcode-break/tree/master/0139-word-break) |
+| [0152-maximum-product-subarray](https://github.com/kushagra1007/Leetcode-break/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/kushagra1007/Leetcode-break/tree/master/0169-majority-element) |
 | [0174-dungeon-game](https://github.com/kushagra1007/Leetcode-break/tree/master/0174-dungeon-game) |
 | [0189-rotate-array](https://github.com/kushagra1007/Leetcode-break/tree/master/0189-rotate-array) |
@@ -373,6 +374,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/kushagra1007/Leetcode-break/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/kushagra1007/Leetcode-break/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/kushagra1007/Leetcode-break/tree/master/0139-word-break) |
+| [0152-maximum-product-subarray](https://github.com/kushagra1007/Leetcode-break/tree/master/0152-maximum-product-subarray) |
 | [0174-dungeon-game](https://github.com/kushagra1007/Leetcode-break/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/kushagra1007/Leetcode-break/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0213-house-robber-ii) |
