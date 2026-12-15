@@ -2,25 +2,43 @@ class Solution {
 public:
     int shortestSubarray(vector<int>& nums, int k) {
         int n = nums.size();
-        
-        vector<long long> prefix(n + 1, 0);
 
-        for(int i = 0; i <n ; i++){
-            prefix[i + 1] = prefix[i] + nums[i];
-        }
+        vector<long long> cumulativeSum(n, 0);
         deque<int> dq;
-        int ans = n + 1;
 
-        for(int i = 0; i <= n; i++){
-            while(!dq.empty() && prefix[i] - prefix[dq.front()] >= k){
-                ans = min(ans, i - dq.front());
+        int result = INT_MAX;
+        int j = 0;
+
+        while (j < n) {
+
+            if (j == 0) {
+                cumulativeSum[j] = nums[j];
+            }
+            else {
+                cumulativeSum[j] = cumulativeSum[j-1] + nums[j];
+            }
+
+            if (cumulativeSum[j] >= k) {
+                result = min(result, j + 1);
+            }
+
+            while (!dq.empty() &&
+                   cumulativeSum[j] - cumulativeSum[dq.front()] >= k) {
+
+                result = min(result, j - dq.front());
                 dq.pop_front();
             }
-            while(!dq.empty() && prefix[i] <= prefix[dq.back()]){
+
+            while (!dq.empty() &&
+                   cumulativeSum[j] <= cumulativeSum[dq.back()]) {
+
                 dq.pop_back();
             }
-            dq.push_back(i);
+
+            dq.push_back(j);
+            j++;
         }
-        return ans == n + 1 ? -1 : ans;
+
+        return result == INT_MAX ? -1 : result;
     }
 };
