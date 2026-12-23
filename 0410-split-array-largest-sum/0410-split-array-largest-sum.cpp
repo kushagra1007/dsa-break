@@ -1,42 +1,41 @@
 class Solution {
 public:
-    int splitArray(vector<int>& nums, int k) {
-        int n = nums.size();
-        int low = *max_element(nums.begin(), nums.end());
-        int high = 0;
 
-        for (int i = 0; i < n; i++) {
-            high += nums[i];
+    bool isPossible(vector<int>& nums, int k, int mid) {
+
+        int sum = 0;
+        int count = 1;
+
+        for(int i = 0; i < nums.size(); i++) {
+
+            if(sum + nums[i] <= mid) {
+                sum += nums[i];
+            }
+            else {
+                count++;
+                sum = nums[i];
+            }
         }
 
-        int answer = high;
+        return count <= k;
+    }
 
-        while (low <= high) {
+    int splitArray(vector<int>& nums, int k) {
+
+        int low = *max_element(nums.begin(), nums.end());
+
+        int high = accumulate(nums.begin(), nums.end(), 0);
+
+        while(low < high) {
+
             int mid = low + (high - low) / 2;
-            int subArrays = 1;
-            int currSum = nums[0];
-            
 
-            for (int i = 1; i < n; i++) {
-                if (currSum + nums[i] > mid) {
-                    subArrays++;
-                    currSum = nums[i];
-                }
-
-                else {
-                    currSum += nums[i];
-                }
+            if(isPossible(nums, k, mid)) {
+                high = mid;
             }
-
-            if (subArrays > k) {
+            else {
                 low = mid + 1;
             }
-
-            else {
-                high = mid - 1;
-            }
-
-
         }
 
         return low;
