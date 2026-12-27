@@ -4,24 +4,29 @@ public:
         int m = mat.size();
         int n = mat[0].size();
 
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
+        int low = 0, high = n - 1;
 
-                int up = (i > 0) ? mat[i - 1][j] : -1;
-                int down = (i < m - 1) ? mat[i + 1][j] : -1;
-                int left = (j > 0) ? mat[i][j - 1] : -1;
-                int right = (j < n - 1) ? mat[i][j + 1] : -1;
+        while(low <= high){
+            int mid = low + (high - low)/2;
 
-                if (mat[i][j] > up &&
-                    mat[i][j] > down &&
-                    mat[i][j] > left &&
-                    mat[i][j] > right) {
-
-                    return {i, j};
+            int maxRow = 0;
+            for(int i = 0; i < m; i++){
+                if(mat[i][mid] > mat[maxRow][mid]){
+                    maxRow = i;
                 }
             }
-        }
+            int left = (mid > 0) ? mat[maxRow][mid - 1] : -1;
+            int right = (mid < n-1) ? mat[maxRow][mid + 1] : -1;
 
+            if(mat[maxRow][mid] > left && mat[maxRow][mid] > right){
+                return {maxRow, mid};
+            } 
+            else if(left > mat[maxRow][mid]){
+                high = mid - 1;
+            } else{
+                low = mid + 1;
+            }
+        }
         return {-1, -1};
     }
 };
