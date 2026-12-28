@@ -352,6 +352,7 @@
 | [0002-add-two-numbers](https://github.com/kushagra1007/Leetcode-break/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/kushagra1007/Leetcode-break/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/kushagra1007/Leetcode-break/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/kushagra1007/Leetcode-break/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/kushagra1007/Leetcode-break/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/kushagra1007/Leetcode-break/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/kushagra1007/Leetcode-break/tree/master/0062-unique-paths) |
@@ -507,6 +508,7 @@
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/kushagra1007/Leetcode-break/tree/master/0012-integer-to-roman) |
 | [0014-longest-common-prefix](https://github.com/kushagra1007/Leetcode-break/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/kushagra1007/Leetcode-break/tree/master/0022-generate-parentheses) |
 | [0044-wildcard-matching](https://github.com/kushagra1007/Leetcode-break/tree/master/0044-wildcard-matching) |
@@ -619,6 +621,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kushagra1007/Leetcode-break/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/kushagra1007/Leetcode-break/tree/master/0012-integer-to-roman) |
 | [0037-sudoku-solver](https://github.com/kushagra1007/Leetcode-break/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/kushagra1007/Leetcode-break/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kushagra1007/Leetcode-break/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
