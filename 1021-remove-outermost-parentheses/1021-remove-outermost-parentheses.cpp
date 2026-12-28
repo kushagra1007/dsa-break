@@ -1,24 +1,22 @@
 class Solution {
 public:
     string removeOuterParentheses(string s) {
-        stack<char> st;
         string ans = "";
+        int start = 0;
+        int count = 0;
 
         for(int i = 0; i < s.length(); i++) {
 
             if(s[i] == '(') {
-                if(!st.empty()) {
-                    ans += s[i];
-                }
-                st.push(s[i]);
+                count++;
+            }
+            else {
+                count--;
             }
 
-            else {
-                st.pop();
-
-                if(!st.empty()) {
-                    ans += s[i];
-                }
+            if(count == 0) {
+                ans += s.substr(start + 1, i - start - 1);
+                start = i + 1;
             }
         }
 
