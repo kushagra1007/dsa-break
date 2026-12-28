@@ -171,6 +171,7 @@
 | [0503-next-greater-element-ii](https://github.com/kushagra1007/Leetcode-break/tree/master/0503-next-greater-element-ii) |
 | [0901-online-stock-span](https://github.com/kushagra1007/Leetcode-break/tree/master/0901-online-stock-span) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/kushagra1007/Leetcode-break/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1021-remove-outermost-parentheses](https://github.com/kushagra1007/Leetcode-break/tree/master/1021-remove-outermost-parentheses) |
 | [1856-maximum-subarray-min-product](https://github.com/kushagra1007/Leetcode-break/tree/master/1856-maximum-subarray-min-product) |
 ## Monotonic Stack
 |  |
@@ -521,6 +522,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/kushagra1007/Leetcode-break/tree/master/0451-sort-characters-by-frequency) |
 | [0516-longest-palindromic-subsequence](https://github.com/kushagra1007/Leetcode-break/tree/master/0516-longest-palindromic-subsequence) |
 | [0796-rotate-string](https://github.com/kushagra1007/Leetcode-break/tree/master/0796-rotate-string) |
+| [1021-remove-outermost-parentheses](https://github.com/kushagra1007/Leetcode-break/tree/master/1021-remove-outermost-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/kushagra1007/Leetcode-break/tree/master/1143-longest-common-subsequence) |
 | [1903-largest-odd-number-in-string](https://github.com/kushagra1007/Leetcode-break/tree/master/1903-largest-odd-number-in-string) |
 ## Depth-First Search
@@ -993,6 +995,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/kushagra1007/Leetcode-break/tree/master/0022-generate-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/kushagra1007/Leetcode-break/tree/master/1021-remove-outermost-parentheses) |
 ## Combinatorics
 |  |
 | ------- |
