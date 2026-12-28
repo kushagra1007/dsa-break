@@ -1,16 +1,22 @@
 class Solution {
 public:
     int maxDepth(string s) {
-        int ans = 0;
-        int count = 0;
-        for(int i = 0; i < s.length(); i++){
-            if(s[i] == '('){
-                count ++;
-                ans = max(ans, count);
-            } else if(s[i] == ')'){
-                count --;
+        stack<char> st;
+        int maxi = 0;
+
+        for(int i = 0; i < s.length(); i++) {
+
+            if(s[i] == '(') {
+                st.push(s[i]);
+
+                maxi = max(maxi, (int)st.size());
+            }
+
+            else if(s[i] == ')') {
+                st.pop();
             }
         }
-        return ans;
+
+        return maxi;
     }
 };
