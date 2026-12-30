@@ -1,28 +1,33 @@
 class Solution {
 public:
-    bool palindrome(string &s, int i, int j){
-        while(i < j){
-            if(s[i] != s[j]){
-                return false;
-            }
-            i++;
-            j--;
-        }
-        return true;
-    }
     string longestPalindrome(string s) {
-        int ans = 0;
-        int start = 0;
+        int n = s.length();
+        int start = 0; 
+        int maxLen = 0;
+
         for(int i = 0; i < s.length(); i++){
-            for(int j = i; j < s.length(); j++){
-                if(palindrome(s, i, j)){
-                    if (j - i + 1 > ans) {
-                        ans = j - i + 1;
-                        start = i;
-                    }
+            
+            int left = i;
+            int right = i;
+            while(left >= 0 && right < n && s[left] == s[right]){
+                if(right - left + 1 > maxLen){
+                    start = left;
+                    maxLen = right - left + 1;
                 }
+                left --;
+                right ++;
+            }
+            left = i; 
+            right = i + 1;
+            while(left >= 0 && right < n && s[left] == s[right]){
+                if(right - left + 1 > maxLen){
+                    start = left;
+                    maxLen = right - left + 1;
+                }
+                left --;
+                right ++;
             }
         }
-        return s.substr(start, ans);
+        return s.substr(start, maxLen);
     }
 };
