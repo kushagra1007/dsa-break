@@ -402,6 +402,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kushagra1007/Leetcode-break/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/kushagra1007/Leetcode-break/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/kushagra1007/Leetcode-break/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/kushagra1007/Leetcode-break/tree/master/0044-wildcard-matching) |
@@ -509,6 +510,7 @@
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kushagra1007/Leetcode-break/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/kushagra1007/Leetcode-break/tree/master/0008-string-to-integer-atoi) |
 | [0012-integer-to-roman](https://github.com/kushagra1007/Leetcode-break/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/kushagra1007/Leetcode-break/tree/master/0013-roman-to-integer) |
@@ -681,6 +683,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kushagra1007/Leetcode-break/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/kushagra1007/Leetcode-break/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/kushagra1007/Leetcode-break/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kushagra1007/Leetcode-break/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -1080,4 +1083,8 @@
 |  |
 | ------- |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/kushagra1007/Leetcode-break/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/kushagra1007/Leetcode-break/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
