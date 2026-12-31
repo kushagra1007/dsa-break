@@ -533,6 +533,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/kushagra1007/Leetcode-break/tree/master/1021-remove-outermost-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/kushagra1007/Leetcode-break/tree/master/1143-longest-common-subsequence) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/kushagra1007/Leetcode-break/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/kushagra1007/Leetcode-break/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/kushagra1007/Leetcode-break/tree/master/1903-largest-odd-number-in-string) |
 ## Depth-First Search
 |  |
@@ -616,6 +617,7 @@
 | [0347-top-k-frequent-elements](https://github.com/kushagra1007/Leetcode-break/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/kushagra1007/Leetcode-break/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/kushagra1007/Leetcode-break/tree/master/0912-sort-an-array) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/kushagra1007/Leetcode-break/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Algorithm X
 |  |
 | ------- |
@@ -652,6 +654,7 @@
 | [0706-design-hashmap](https://github.com/kushagra1007/Leetcode-break/tree/master/0706-design-hashmap) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/kushagra1007/Leetcode-break/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/kushagra1007/Leetcode-break/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/kushagra1007/Leetcode-break/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Dancing Links
 |  |
 | ------- |
