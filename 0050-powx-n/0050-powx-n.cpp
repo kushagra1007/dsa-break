@@ -1,23 +1,28 @@
 class Solution {
 public:
-    double fastPow(double x, long long n){
-        if(n==0){
+    double solve(double x, long long n) {
+        if(n == 0) {
             return 1.0;
+        }
 
+        double ans = solve(x, n / 2);
+
+        if(n % 2 == 0) {
+            return ans * ans;
         }
-        double half = fastPow(x,n/2);
-        if(n%2 == 0){
-            return half*half;
-        }
-        else{
-            return half*half*x;
+        else {
+            return ans * ans * x;
         }
     }
+
     double myPow(double x, int n) {
-        long long N = n;
-        if(n<0){
-            return 1.0/fastPow(x,-N);
+        long long power = n;
+
+        if(power < 0) {
+            power = -power;
+            return 1.0 / solve(x, power);
         }
-        return fastPow(x,N);
+
+        return solve(x, power);
     }
 };
