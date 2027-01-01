@@ -1,17 +1,20 @@
 class Solution {
 public:
-    vector<string> generateParenthesis(int n) {
-        vector<vector<string>> dp(n+1);
-        dp[0] = {""};
-        for(int i = 1; i <= n; i++){
-            for(int j = 0; j < i; j++){
-                for(string left : dp[j]){
-                    for(string right : dp[i-j-1]){
-                        dp[i].push_back("(" + left + ")" + right);
-                    }
-                }
-            }
+    void solve(int n, int open, int close, string s, vector<string>& ans){
+        if(open == n && close == n){
+            ans.push_back(s);
+            return;
         }
-        return dp[n];
+        if(open < n){
+            solve(n, open + 1, close, s + '(', ans);
+        }
+        if(close < open){
+            solve(n, open, close + 1, s + ')', ans);
+        }
+    }
+    vector<string> generateParenthesis(int n) {
+        vector<string> ans;
+        solve(n, 0, 0, "", ans);
+        return ans;
     }
 };
